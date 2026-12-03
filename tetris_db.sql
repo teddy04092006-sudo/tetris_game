@@ -1,0 +1,9 @@
+CREATE DATABASE IF NOT EXISTS tetris_db;
+USE tetris_db;
+CREATE TABLE IF NOT EXISTS NguoiChoi (
+    ID INT AUTO_INCREMENT PRIMARY KEY,
+    Ten VARCHAR(50),
+    Diem INT,
+    Level INT,
+    NgayChoi DATETIME
+);
