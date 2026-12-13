@@ -16,3 +16,5 @@ A desktop **Java** Tetris game featuring sound effects (`sounds/`), local leader
 javac Main.java
 java Main
 ```
+
+[![CI](https://github.com/teddy04092006-sudo/tetris_game/actions/workflows/ci.yml/badge.svg)](https://github.com/teddy04092006-sudo/tetris_game/actions/workflows/ci.yml)
